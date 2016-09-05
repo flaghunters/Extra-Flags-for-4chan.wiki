@@ -1,4 +1,4 @@
-National folders are named according to what their hover text is on 4chan by default (except for Timor-Leste, which upon hover shows 'Unknown').
+National folders (and thus this page) are organised and named according to what their hover text is on 4chan by default (except for Timor-Leste, which upon hover shows 'Unknown').
 
 ## Afghanistan
 Several provinces are the only flags of Afghanistan available.
